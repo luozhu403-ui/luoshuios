@@ -12,6 +12,13 @@
     <!-- LuoshuiOS: replace the About-phone RisingOS logo after sync (repo <copyfile>) -->
     <copyfile src="branding/risingOS_logo.png" dest="packages/apps/Personalizations/res/drawable-nodpi/risingOS_logo.png" />
     <copyfile src="branding/bootanimation_black.zip" dest="vendor/rising/prebuilts/bootanimation/bootanimation_rising.zip" />
+
+    <!-- LuoshuiOS: UI system name / version -> 洛水OS -->
+    <copyfile src="branding/version.mk" dest="vendor/rising/config/version.mk" />
+    <copyfile src="branding/personalizations_custom_strings.xml" dest="packages/apps/Personalizations/res/values/custom_strings.xml" />
+    <copyfile src="branding/personalizations_custom_arrays.xml" dest="packages/apps/Personalizations/res/values/custom_arrays.xml" />
+    <copyfile src="branding/updater_strings.xml" dest="packages/apps/Updater/app/src/main/res/values/strings.xml" />
+    <copyfile src="branding/updater_ui_strings.xml" dest="packages/apps/Updater/app/src/main/res/values/updater_ui_strings.xml" />
   </project>
   <project path="device/xiaomi/rodin-kernel"     name="android_kernel_xiaomi_rodin"   remote="luoshui" revision="17.0" />
 
