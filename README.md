@@ -37,3 +37,13 @@ m bacon
 ```
 
 （把 `luoshui_rodin.mk` 放进 `device/xiaomi/rodin/`，并在 `AndroidProducts.mk` 里加一行）
+
+## 内核
+
+`device/xiaomi/rodin-kernel`（= `luozhu403-ui/android_kernel_xiaomi_rodin` @ 17.0）的 `images/Image.lz4` 已替换为
+[server0608/Xiaomi_Rodin_Kernel_Enhance](https://github.com/server0608/Xiaomi_Rodin_Kernel_Enhance) 的预编译内核：
+
+- 版本：`6.6.166-403Forbidden-g629ea6723feb`（Release `v6.6.166-403Forbidden-g629ea6723feb-20261229-0238`）
+- 内置：BakaSU 1.0.0、SuSFS 2.4.0、NoMount 驱动、BBRv3、MGLRU、DAMON、ZSTD 1.5.7
+- 刷机后另装：同 Release 的 `BakaSU_v1.0.0_35354-arm64-v8a-release.apk`（管理器）、可选 `NoMount-v2.4.1-release-900.zip`
+- 也可不走 ROM 构建：刷完 ROM 后在 Recovery 里刷 `Rodin-…-AnyKernel3.zip`
