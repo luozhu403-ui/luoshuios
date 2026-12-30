@@ -8,7 +8,10 @@
   <remote name="luoshui" fetch="https://github.com/luozhu403-ui" />
 
   <!-- device tree + prebuilt kernel: fork of crdroidandroid (Android 17) -->
-  <project path="device/xiaomi/rodin"            name="android_device_xiaomi_rodin"   remote="luoshui" revision="17.0" />
+  <project path="device/xiaomi/rodin"            name="android_device_xiaomi_rodin"   remote="luoshui" revision="17.0">
+    <!-- LuoshuiOS: replace the About-phone RisingOS logo after sync (repo <copyfile>) -->
+    <copyfile src="branding/risingOS_logo.png" dest="packages/apps/Personalizations/res/drawable-nodpi/risingOS_logo.png" />
+  </project>
   <project path="device/xiaomi/rodin-kernel"     name="android_kernel_xiaomi_rodin"   remote="luoshui" revision="17.0" />
 
   <!-- vendor blobs + MTK/Xiaomi support: fork of Nighty-X-Rodin (lineage-24.0 = Android 17) -->
